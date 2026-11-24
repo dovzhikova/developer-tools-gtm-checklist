@@ -89,6 +89,8 @@ Your buyers increasingly ask ChatGPT, Claude, Perplexity, and Gemini before they
 
 > Check it (free): [AI visibility checker](https://gtm-labs.co/ai-visibility-checker)
 
+[Inspect a sample AI visibility report](https://github.com/dovzhikova/ai-visibility-scorer/blob/main/examples/reviewed-run.json). Compare the number of questions attempted with the answers received, then read each answer to see whether a brand mention was a recommendation.
+
 ---
 
 ## Further reading
